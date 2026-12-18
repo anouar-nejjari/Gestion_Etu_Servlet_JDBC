@@ -1,0 +1,3 @@
+
+pour test de le projet sur tomcat 10+ :
+http://localhost:8080/GestionEtudiants/etudiants
